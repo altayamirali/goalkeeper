@@ -1,0 +1,46 @@
+name: 🎯 Цель
+description: Что хочу сделать или чего достичь (полумарафон, 24 книги, переезд)
+title: "🎯 "
+labels: ["цель"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        После создания выбери **метку сферы** (здоровье, работа, деньги…) и **квартал** (milestone), к которому хочешь успеть.
+        Прогресс пиши **комментариями** к этой цели — это и будет журнал.
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Зачем
+      description: Почему это важно для меня? Это то, что удержит, когда станет лень.
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Как пойму, что сделал
+      description: Конкретный и проверяемый результат. Не «больше читать», а «прочитать 24 книги».
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги
+      description: |
+        Каждый шаг — отдельный чекбокс, GitHub сам посчитает прогресс («2 of 5 tasks»).
+        Для числовой цели шаги — промежуточные отметки: «6 книг — март», «12 книг — июнь»…
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: Дедлайн
+      placeholder: например, 1 октября 2027

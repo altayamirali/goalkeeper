@@ -1,0 +1,21 @@
+name: Итоги месяца
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"  # 1-го числа каждого месяца в 06:00 UTC
+  workflow_dispatch:      # ручной запуск: Actions → «Итоги месяца» → Run workflow
+
+permissions:
+  contents: write  # сохранить снимок в history/
+  issues: write    # создать issue с итогами
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/scripts/monthly_review.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
