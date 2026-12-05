@@ -1,0 +1,527 @@
+{
+ "year": 2027,
+ "repo": "altayamirali/goalkeeper",
+ "today": "2027-05-14",
+ "generated_at": "2027-05-14T09:30:00+00:00",
+ "goals": [
+  {
+   "number": 1,
+   "title": "Пробежать полумарафон",
+   "type": "goal",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "здоровье",
+     "color": "C2E0C6"
+    }
+   ],
+   "milestone": "Q4 2027",
+   "why": "Хочу вернуть форму и доказать себе, что могу.",
+   "done_when": "Финишировал на официальном забеге 21.1 км.",
+   "rule": null,
+   "deadline": "10 октября 2027",
+   "steps": [
+    {
+     "text": "Купить нормальные кроссовки",
+     "done": true
+    },
+    {
+     "text": "5 км без остановки",
+     "done": true
+    },
+    {
+     "text": "10 км — июнь",
+     "done": false
+    },
+    {
+     "text": "Зарегистрироваться на забег",
+     "done": false
+    },
+    {
+     "text": "Финишировать 21.1 км",
+     "done": false
+    }
+   ],
+   "notes": [
+    {
+     "date": "2027-02-11T19:00:00Z",
+     "text": "Первая пробежка за два года. 2 км и одышка."
+    },
+    {
+     "date": "2027-04-28T19:00:00Z",
+     "text": "Пробежал 5 км без остановки! 31 минута."
+    }
+   ],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 2,
+   "title": "Прочитать 24 книги",
+   "type": "goal",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "учёба",
+     "color": "D4C5F9"
+    }
+   ],
+   "milestone": "Q4 2027",
+   "why": "Хочу снова читать, а не листать ленту.",
+   "done_when": "24 прочитанные книги в списке.",
+   "rule": null,
+   "deadline": null,
+   "steps": [
+    {
+     "text": "6 книг — март",
+     "done": true
+    },
+    {
+     "text": "12 книг — июнь",
+     "done": false
+    },
+    {
+     "text": "18 книг — сентябрь",
+     "done": false
+    },
+    {
+     "text": "24 книги — декабрь",
+     "done": false
+    }
+   ],
+   "notes": [
+    {
+     "date": "2027-05-09T19:00:00Z",
+     "text": "9-я книга: «Атомные привычки». Очень в тему."
+    }
+   ],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 3,
+   "title": "Подушка безопасности на 6 месяцев",
+   "type": "goal",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "деньги",
+     "color": "FEF2C0"
+    }
+   ],
+   "milestone": "Q3 2027",
+   "why": "Чтобы не бояться потерять работу.",
+   "done_when": null,
+   "rule": null,
+   "deadline": "30 сентября 2027",
+   "steps": [
+    {
+     "text": "Посчитать расходы за месяц",
+     "done": true
+    },
+    {
+     "text": "Открыть накопительный счёт",
+     "done": true
+    },
+    {
+     "text": "Накопить на 2 месяца",
+     "done": true
+    },
+    {
+     "text": "На 4 месяца",
+     "done": false
+    },
+    {
+     "text": "На 6 месяцев",
+     "done": false
+    }
+   ],
+   "notes": [
+    {
+     "date": "2027-05-01T19:00:00Z",
+     "text": "Есть 2 месяца! Автоперевод 20% с зарплаты работает."
+    }
+   ],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 4,
+   "title": "Английский до B2",
+   "type": "goal",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "учёба",
+     "color": "D4C5F9"
+    },
+    {
+     "name": "работа",
+     "color": "BFD4F2"
+    }
+   ],
+   "milestone": "Q4 2027",
+   "why": "Для работы в международной команде.",
+   "done_when": null,
+   "rule": null,
+   "deadline": null,
+   "steps": [
+    {
+     "text": "Пройти тест уровня",
+     "done": true
+    },
+    {
+     "text": "Найти преподавателя",
+     "done": true
+    },
+    {
+     "text": "50 уроков",
+     "done": false
+    },
+    {
+     "text": "Пробный IELTS на 6.0",
+     "done": false
+    }
+   ],
+   "notes": [],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 5,
+   "title": "Запустить свой pet-проект",
+   "type": "goal",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "работа",
+     "color": "BFD4F2"
+    }
+   ],
+   "milestone": "Q2 2027",
+   "why": "Давно хочу сделать что-то своё.",
+   "done_when": null,
+   "rule": null,
+   "deadline": "30 июня 2027",
+   "steps": [
+    {
+     "text": "Идея и план",
+     "done": true
+    },
+    {
+     "text": "MVP",
+     "done": false
+    },
+    {
+     "text": "Первые 10 пользователей",
+     "done": false
+    }
+   ],
+   "notes": [],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 6,
+   "title": "Съездить в Грузию с семьёй",
+   "type": "goal",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "отношения",
+     "color": "F9D0C4"
+    }
+   ],
+   "milestone": "Q3 2027",
+   "why": null,
+   "done_when": null,
+   "rule": null,
+   "deadline": null,
+   "steps": [
+    {
+     "text": "Выбрать даты",
+     "done": true
+    },
+    {
+     "text": "Купить билеты",
+     "done": false
+    },
+    {
+     "text": "Забронировать жильё",
+     "done": false
+    }
+   ],
+   "notes": [],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 7,
+   "title": "Спорт 3 раза в неделю",
+   "type": "habit",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "здоровье",
+     "color": "C2E0C6"
+    }
+   ],
+   "milestone": "Q4 2027",
+   "why": "Энергия и сон.",
+   "done_when": null,
+   "rule": "3 тренировки в неделю",
+   "deadline": null,
+   "steps": [
+    {
+     "text": "Январь",
+     "done": true
+    },
+    {
+     "text": "Февраль",
+     "done": true
+    },
+    {
+     "text": "Март",
+     "done": false
+    },
+    {
+     "text": "Апрель",
+     "done": true
+    },
+    {
+     "text": "Май",
+     "done": false
+    },
+    {
+     "text": "Июнь",
+     "done": false
+    },
+    {
+     "text": "Июль",
+     "done": false
+    },
+    {
+     "text": "Август",
+     "done": false
+    },
+    {
+     "text": "Сентябрь",
+     "done": false
+    },
+    {
+     "text": "Октябрь",
+     "done": false
+    },
+    {
+     "text": "Ноябрь",
+     "done": false
+    },
+    {
+     "text": "Декабрь",
+     "done": false
+    }
+   ],
+   "notes": [
+    {
+     "date": "2027-03-30T19:00:00Z",
+     "text": "Март провалил — болел две недели."
+    }
+   ],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 8,
+   "title": "Читать 20 минут перед сном",
+   "type": "habit",
+   "state": "open",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "учёба",
+     "color": "D4C5F9"
+    }
+   ],
+   "milestone": "Q4 2027",
+   "why": null,
+   "done_when": null,
+   "rule": "каждый вечер, без телефона",
+   "deadline": null,
+   "steps": [
+    {
+     "text": "Март",
+     "done": true
+    },
+    {
+     "text": "Апрель",
+     "done": true
+    },
+    {
+     "text": "Май",
+     "done": false
+    },
+    {
+     "text": "Июнь",
+     "done": false
+    },
+    {
+     "text": "Июль",
+     "done": false
+    },
+    {
+     "text": "Август",
+     "done": false
+    },
+    {
+     "text": "Сентябрь",
+     "done": false
+    },
+    {
+     "text": "Октябрь",
+     "done": false
+    },
+    {
+     "text": "Ноябрь",
+     "done": false
+    },
+    {
+     "text": "Декабрь",
+     "done": false
+    }
+   ],
+   "notes": [],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": null
+  },
+  {
+   "number": 9,
+   "title": "Сдать на права",
+   "type": "goal",
+   "state": "completed",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "хобби",
+     "color": "BFDADC"
+    }
+   ],
+   "milestone": "Q1 2027",
+   "why": null,
+   "done_when": null,
+   "rule": null,
+   "deadline": null,
+   "steps": [
+    {
+     "text": "Теория",
+     "done": true
+    },
+    {
+     "text": "Вождение",
+     "done": true
+    },
+    {
+     "text": "Экзамен",
+     "done": true
+    }
+   ],
+   "notes": [],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": "2027-03-18T15:00:00Z"
+  },
+  {
+   "number": 10,
+   "title": "Пройти курс по Python",
+   "type": "goal",
+   "state": "completed",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "работа",
+     "color": "BFD4F2"
+    }
+   ],
+   "milestone": "Q1 2027",
+   "why": null,
+   "done_when": null,
+   "rule": null,
+   "deadline": null,
+   "steps": [
+    {
+     "text": "Основы",
+     "done": true
+    },
+    {
+     "text": "Финальный проект",
+     "done": true
+    }
+   ],
+   "notes": [],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": "2027-02-27T15:00:00Z"
+  },
+  {
+   "number": 11,
+   "title": "Выучить китайский",
+   "type": "goal",
+   "state": "not_planned",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "areas": [
+    {
+     "name": "учёба",
+     "color": "D4C5F9"
+    }
+   ],
+   "milestone": "Q2 2027",
+   "why": null,
+   "done_when": null,
+   "rule": null,
+   "deadline": null,
+   "steps": [
+    {
+     "text": "Найти курс",
+     "done": true
+    },
+    {
+     "text": "HSK 1",
+     "done": false
+    }
+   ],
+   "notes": [],
+   "created_at": "2027-01-02T10:00:00Z",
+   "closed_at": "2027-04-02T15:00:00Z"
+  }
+ ],
+ "reviews": [
+  {
+   "title": "📝 Итоги: январь 2027",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "state": "closed",
+   "created_at": "2027-02-01T06:00:00Z"
+  },
+  {
+   "title": "📝 Итоги: февраль 2027",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "state": "closed",
+   "created_at": "2027-03-01T06:00:00Z"
+  },
+  {
+   "title": "📝 Итоги: март 2027 и Q1",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "state": "closed",
+   "created_at": "2027-04-01T06:00:00Z"
+  },
+  {
+   "title": "📝 Итоги: апрель 2027",
+   "url": "https://github.com/altayamirali/goalkeeper/issues",
+   "state": "open",
+   "created_at": "2027-05-01T06:00:00Z"
+  }
+ ]
+}

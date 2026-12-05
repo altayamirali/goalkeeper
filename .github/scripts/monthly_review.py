@@ -11,32 +11,16 @@
 """
 
 import datetime as dt
-import json
 import os
-import re
 import subprocess
 from pathlib import Path
 
-GOAL_LABELS = {"цель", "привычка"}
+from goals import is_goal, list_issues, owner, run, tasks
+
 REVIEW_LABEL = "итоги"
 MONTHS = ["январь", "февраль", "март", "апрель", "май", "июнь",
           "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"]
-TASK = re.compile(r"^\s*[-*] \[([ xX])\]", re.MULTILINE)
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
-
-
-def run(*cmd: str) -> str:
-    return subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
-
-
-def list_issues(query: str) -> list[dict]:
-    pages = json.loads(run("gh", "api", "--paginate", "--slurp",
-                           f"repos/{{owner}}/{{repo}}/issues?per_page=100&{query}"))
-    return [i for page in pages for i in page if "pull_request" not in i]
-
-
-def is_goal(issue: dict) -> bool:
-    return bool(GOAL_LABELS & {label["name"] for label in issue["labels"]})
 
 
 def link(issue: dict) -> str:
@@ -45,8 +29,8 @@ def link(issue: dict) -> str:
 
 
 def progress(body: str) -> str:
-    marks = TASK.findall(body or "")
-    done, total = sum(m != " " for m in marks), len(marks)
+    steps = tasks(body)
+    done, total = sum(s["done"] for s in steps), len(steps)
     if total == 0:
         return "нет шагов"
     filled = done * 10 // total
@@ -90,9 +74,10 @@ def main() -> None:
     else:
         title = f"📝 Итоги: {month_name} {year}"
 
-    open_goals = [i for i in list_issues("state=open") if is_goal(i)]
+    me = owner()
+    open_goals = [i for i in list_issues("state=open") if is_goal(i, me)]
     closed_goals = [i for i in list_issues(f"state=closed&since={first_day}T00:00:00Z")
-                    if is_goal(i) and first_day.isoformat() <= i["closed_at"][:10] <= last_day.isoformat()]
+                    if is_goal(i, me) and first_day.isoformat() <= i["closed_at"][:10] <= last_day.isoformat()]
     table = progress_table(open_goals)
     closed = closed_list(closed_goals)
 
@@ -148,7 +133,7 @@ def main() -> None:
         print(f"Issue «{title}» уже есть, пропускаю")
     else:
         run("gh", "api", "repos/{owner}/{repo}/issues", "-f", f"title={title}", "-f", f"body={body}",
-            "-f", f"labels[]={REVIEW_LABEL}", "-f", f"assignees[]={os.environ['OWNER']}")
+            "-f", f"labels[]={REVIEW_LABEL}", "-f", f"assignees[]={me}")
 
     snapshot_path.parent.mkdir(exist_ok=True)
     snapshot_path.write_text(snapshot, encoding="utf-8")
